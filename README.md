@@ -40,6 +40,14 @@ Oracle PeopleSoft and previously LiveCode.
 - **[tempsecret.link](https://tempsecret.link)**: end-to-end encrypted
   one-time secret sharing: send a password or key through a link that only
   works once. *(Private source.)*
+
+#### 📷 Photography
+
+- **[fujitag](https://github.com/rbscholtus/fujitag)**: finds which Fujifilm
+  film simulation recipe each photo was taken with, by matching the camera's
+  settings against the Fuji X Weekly recipes (including tweaked ones), and
+  writes it into the title, description and keywords that Apple Photos,
+  FastRawViewer and Finder show. Go and ExifTool. *(In testing.)*
 - **[fujiwatch](https://github.com/rbscholtus/fujiwatch)**: a daily price
   watcher for Fujifilm X-mount gear in Vietnamese camera shops. Runs on GitHub
   Actions, sends alerts, and publishes a Svelte price-history site.
