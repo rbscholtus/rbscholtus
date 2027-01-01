@@ -1,6 +1,6 @@
 # Barend Scholtus
 
-**AI agentic coder · Student systems manager at RMIT University Vietnam · Photographer · Dad**
+**AI agentic coder · Student systems support manager · Photographer · Dad**
 
 I build software in Go with AI coding agents, and I take projects all the way:
 tests, CI, docs, and a version you can try in your browser. By day I lead the
